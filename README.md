@@ -2,7 +2,7 @@
 
 > December 2025
 
-Project bio
+A collection of various small mini-games made in Javascript, HTML and CSS for Web 1 - Winter 2025
 
 **👉 Live Site:** https://kube-slide.github.io/MiniGameHub/
 
